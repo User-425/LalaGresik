@@ -1,0 +1,33 @@
+/* 
+#015fc9 Primary
+#1772d9 Seconmd
+#3089ef Trith
+#d9e5f9 TERANG
+*/
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled, .dataTables_wrapper .dataTables_paginate .paginate_button.disabled:hover, .dataTables_wrapper .dataTables_paginate .paginate_button.disabled:active {
+  color: rgb(178, 176, 176) !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current, .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+	color: #fff !important;
+}
+
+.table tbody tr{
+  background-color: rgb(187, 224, 246) !important;
+}
+
+.form-control:focus{
+  border-color: #0852a8 !important;
+}
+
+.bg-custom{
+  background-color:darkolivegreen;
+}
+
+.customized-bg1 {
+  background: linear-gradient(rgba(73, 197, 255, 0.9), #015fc9);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
